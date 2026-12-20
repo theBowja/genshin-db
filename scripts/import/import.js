@@ -561,8 +561,8 @@ console.log(gameVersion);
 // importData('achievementgroups');
 // importData('adventureranks'); // max 60
 
-importData('tcgcharactercards');
-importData('tcgenemycards');
+// importData('tcgcharactercards');
+// importData('tcgenemycards');
 // importData('tcgactioncards');
 // importData('tcgcardbacks');
 // importData('tcgcardboxes');
