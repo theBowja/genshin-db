@@ -1,4 +1,4 @@
-declare module "@genshin-db/tcg" {
+declare module "genshin-db" {
 	//deprecated
 	export interface TalentMaterial { // English only
 		name: string;

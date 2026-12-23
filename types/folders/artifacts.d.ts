@@ -1,4 +1,4 @@
-declare module "@genshin-db/tcg" {
+declare module "genshin-db" {
 	export interface Artifact {
 		id: number;
 		name: string;

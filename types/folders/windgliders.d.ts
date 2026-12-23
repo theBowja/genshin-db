@@ -1,4 +1,4 @@
-declare module "@genshin-db/tcg" {
+declare module "genshin-db" {
 	export interface WindGlider {
 		id: number;
 		name: string;

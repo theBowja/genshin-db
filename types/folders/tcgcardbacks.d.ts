@@ -1,4 +1,4 @@
-declare module "@genshin-db/tcg" {
+declare module "genshin-db" {
 	export interface TcgCardBacks {
 		id: number;
 		name: string; // translated

@@ -1,4 +1,4 @@
-declare module "@genshin-db/tcg" {
+declare module "genshin-db" {
 	export interface Enemy {
 		id: number; // archive id
 		monsterId: number; // might be different from id
